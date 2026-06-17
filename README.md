@@ -1,4 +1,4 @@
-# maple.nvimon 
+# maple.nvim
 
 A small Neovim plugin for editing and running [Maple](https://www.maplesoft.com/products/maple/) inspired by [macaulay2.nvim](https://github.com/Macaulean/macaulay2.nvim) and [SublimeTextMaple](https://github.com/johnpmay/SublimeTextMaple). 
 
