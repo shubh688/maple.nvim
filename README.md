@@ -137,6 +137,7 @@ These mappings are available for custom keymaps:
 
 ## To-do
 
+- LSP.
 - Tree-sitter integration.
 
 ## License
